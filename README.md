@@ -200,19 +200,4 @@
 | `district_results.csv` | результаты по районам |
 | `errors.csv` | прогноз и ошибка для каждого фото |
 
-Установка (Windows):
 
-    python -m venv .venv
-    .venv\Scripts\python -m pip install -r requirements.txt
-
-Запуск:
-
-    .venv\Scripts\python train.py      # признаки, обучение, проверка
-    .venv\Scripts\python plot.py       # results.png
-    .venv\Scripts\python analyze.py    # графики ошибок, errors.csv, примеры
-    .venv\Scripts\python metrics.py    # metrics.csv
-
-Если есть `features.csv`, `train.py` не запускает SegFormer. После замены фото
-удалите `features.csv`. Для сбора новых данных `download.py` требует токен
-Mapillary и сохраняет фото в `data/photos_new`; затем нужны новые оценки
-(`rate.py`). Новая выборка может дать другие результаты.
