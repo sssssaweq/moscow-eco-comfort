@@ -1,3 +1,4 @@
+
 """Сравнение нескольких нейросетей сегментации как источников признаков."""
 from pathlib import Path
 import matplotlib
@@ -92,8 +93,8 @@ for container in ax.containers:
 ax.set_ylabel("MAE, баллы (меньше — лучше)")
 ax.set_xlabel("")
 ax.set_title("Ошибка прогноза при разных нейросетях сегментации")
-ax.set_ylim(0, baseline * 1.15)
-ax.legend(frameon=False)
+ax.set_ylim(0, baseline * 1.3)
+ax.legend(frameon=False, loc="upper center", ncol=3, fontsize=9)
 ax.spines[["top", "right"]].set_visible(False)
 ax.figure.tight_layout()
 ax.figure.savefig("model_comparison.png", dpi=150)
