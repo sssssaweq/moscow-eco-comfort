@@ -1,0 +1,7 @@
+Нейросеть,Модель,MAE,RMSE,R2
+SegFormer-B0,Линейная регрессия,0.746,0.932,0.427
+SegFormer-B0,Random Forest,0.772,0.962,0.389
+SegFormer-B5,Линейная регрессия,0.732,0.93,0.429
+SegFormer-B5,Random Forest,0.781,0.97,0.379
+Mask2Former-tiny,Линейная регрессия,0.744,0.93,0.429
+Mask2Former-tiny,Random Forest,0.754,0.967,0.382
